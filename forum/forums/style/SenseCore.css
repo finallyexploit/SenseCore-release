@@ -1,0 +1,358 @@
+/*****************************************************************
+SenseCore forum skin — flat KSS
+*****************************************************************/
+
+@import url("Cobalt.css");
+
+:root{
+	--bg:#0f0f0f;
+	--panel:#232323;
+	--bar:#2a2a2a;
+	--line:#3a3a3a;
+	--line-soft:#2f2f2f;
+	--text:#c8c8c8;
+	--dim:#9a9a9a;
+	--mute:#707070;
+	--accent:#b4e61e;
+}
+
+html,body{background:var(--bg) !important;color:var(--text)}
+body{
+	font-family:Verdana,Tahoma,"Segoe UI",Arial,sans-serif !important;
+	font-size:11px;
+	-webkit-font-smoothing:antialiased;
+}
+
+.pun{width:min(1680px,96vw) !important;margin:0 auto 40px !important;font-size:11px}
+.pun a:link,.pun a:visited{color:var(--text);text-decoration:none}
+.pun a:hover{color:var(--accent);text-decoration:none}
+
+/* top nav */
+.gs-navbar{
+	background:var(--bar) !important;
+	border:0 !important;
+	border-bottom:1px solid var(--line) !important;
+	border-radius:0 !important;
+	min-height:40px !important;
+	position:relative;
+}
+.gs-navbar:before{
+	content:"";display:block;position:absolute;left:0;top:0;height:3px;width:100%;
+	background:linear-gradient(90deg,#1e5799 0%,#f300ff 50%,#e0ff00 100%);
+}
+.gs-nav-container{
+	width:min(1680px,96vw) !important;height:40px !important;margin:0 auto;
+	display:flex;align-items:center;border:0 !important;
+}
+.gs-navbar ul{border:0 !important;display:flex;align-items:center;height:40px;margin:0}
+.gs-navbar li{border:0 !important;height:40px !important;display:flex;align-items:center}
+.gs-navbar li a,.gs-navbar a{
+	font-family:inherit !important;font-size:11px !important;font-weight:400 !important;
+	letter-spacing:0;text-transform:none;color:var(--dim) !important;
+	padding:0 12px !important;line-height:40px !important;border-radius:0 !important;
+}
+.gs-navbar li a:hover,.gs-navbar a:hover{color:#fff !important}
+.gs-navbar .fa{font-size:12px}
+.gs-divider{display:none}
+.gs-navbar{display:none !important}
+.gs-topbar{height:3px;width:100%;background:linear-gradient(90deg,#2b6cff 0%,#a020f0 52%,#e8ff2a 100%)}
+
+/* header block */
+#brdheader{margin:8px 0 0 !important}
+#brdheader .box{
+	background:var(--panel) !important;
+	border:1px solid var(--line) !important;
+	border-radius:0 !important;
+}
+#brdtitle{padding:14px 16px 6px !important}
+#brdtitle h1{
+	font-family:inherit !important;font-size:22px !important;font-weight:400 !important;
+	letter-spacing:0;line-height:1.1;text-transform:lowercase;
+}
+#brdtitle h1 a{color:var(--text) !important}
+#brdtitle h1 span{color:var(--accent) !important}
+#brddesc{padding-left:16px}
+#brddesc p,#brddesc p span{font-size:10px !important;color:var(--mute) !important}
+
+#brdheader .inbox{padding:0 16px !important}
+#brdheader #brdmenu{
+	background:var(--bar) !important;border:0 !important;
+	border-top:1px solid var(--line) !important;
+	margin-top:10px;padding:0 !important;height:26px;display:flex;align-items:center;
+}
+#brdmenu ul{display:flex}
+#brdmenu a{
+	font-size:11px !important;font-weight:400;letter-spacing:0;text-transform:none;
+	color:var(--dim) !important;padding:0 10px;line-height:26px;
+}
+#brdmenu a:hover{color:#fff !important}
+#brdwelcome{
+	background:var(--bar) !important;border-top:1px solid var(--line) !important;
+	padding:6px 16px !important;font-size:11px !important;
+}
+#brdwelcome p,#brdwelcome .conl{color:var(--dim) !important;font-size:11px !important}
+
+/* blocks */
+.block{margin-bottom:8px !important}
+.pun h2{
+	background:var(--bar) !important;background-image:none !important;
+	border:1px solid var(--line) !important;border-bottom:0 !important;
+	border-radius:0 !important;color:var(--text) !important;
+	font-size:11px !important;font-weight:700 !important;letter-spacing:0;
+	text-transform:none;padding:5px 8px !important;line-height:1.4;filter:none !important;
+}
+.pun h2 span{color:var(--text) !important;background:none !important;padding:0 !important}
+.pun .block .box,.pun .blocktable .box{
+	background:var(--panel) !important;border:1px solid var(--line) !important;
+	border-radius:0 !important;overflow:hidden;
+}
+.pun .block .box .inbox,.pun .blocktable .inbox{padding:0 !important}
+
+/* tables */
+.pun .blocktable table{width:100%;border-collapse:collapse}
+.pun .blocktable th{
+	background:var(--bar) !important;color:var(--dim) !important;
+	font-size:10px !important;font-weight:400 !important;letter-spacing:0;text-transform:none;
+	border:0 !important;border-bottom:1px solid var(--line) !important;
+	padding:5px 8px !important;text-align:left;
+}
+.pun .blocktable td{
+	background:transparent !important;border:0 !important;
+	border-bottom:1px solid var(--line-soft) !important;
+	padding:6px 8px !important;font-size:11px !important;color:var(--text);
+}
+.pun .blocktable tr:last-child td{border-bottom:0 !important}
+.pun .blocktable tr:hover td{background:#232323 !important}
+.pun .blocktable .tc2,.pun .blocktable .tc3{width:60px;text-align:center;color:var(--dim)}
+.pun .blocktable .tcr{width:220px}
+.pun .blocktable td.tcl a{font-weight:700;color:var(--text) !important}
+.pun .blocktable td.tcl a:hover{color:var(--accent) !important}
+.pun .forumdesc{font-size:10px !important;color:var(--mute) !important}
+.pun .blocktable .tcr .byuser,.pun .blocktable .tcr .byuser a{
+	color:var(--dim) !important;font-size:10px
+}
+.pun .blocktable .tcr .dateline{color:var(--mute) !important;font-size:10px}
+
+/* chat */
+#idx1.blocktable .inbox{padding:0 !important}
+#ajaxChatChatList{
+	height:150px !important;background:#151515 !important;border:0 !important;
+	border-bottom:1px solid var(--line) !important;color:var(--dim) !important;
+	font-size:11px !important;padding:6px 8px !important;overflow-y:auto;
+}
+#idx1 thead{display:none}
+#ajaxChatInputFieldContainer{background:var(--panel) !important;border:0 !important;padding:4px 6px !important}
+#ajaxChatInputField{
+	background:#151515 !important;border:1px solid var(--line) !important;
+	border-radius:0 !important;color:var(--text) !important;padding:5px 7px !important;
+	font-size:11px !important;width:100% !important;
+}
+
+/* forms */
+.pun input[type=text],.pun input[type=password],.pun textarea,.pun select{
+	background:#151515 !important;border:1px solid var(--line) !important;
+	border-radius:0 !important;color:var(--text) !important;padding:4px 6px !important;font-size:11px !important;
+}
+.pun input[type=submit],.pun input[type=button],.pun button,.pun .button{
+	background:var(--bar) !important;color:var(--text) !important;
+	border:1px solid var(--line) !important;border-radius:0 !important;
+	font-weight:400 !important;font-size:11px !important;letter-spacing:0;text-transform:none;
+	padding:4px 12px !important;cursor:pointer;
+}
+.pun input[type=submit]:hover{background:#333 !important;color:#fff !important}
+
+/* footer */
+#brdfooter{margin-top:8px !important}
+#brdfooter .box{
+	background:var(--panel) !important;border:1px solid var(--line) !important;
+	border-radius:0 !important;
+}
+#brdfooter .inbox{padding:6px 8px !important}
+#brdfooter p,#brdfooter a,#brdfooter li,#brdfooter span,#brdfooter .conl{
+	font-size:10px !important;color:var(--dim) !important;
+}
+#brdfooter a:hover{color:var(--accent) !important}
+#brdstats .conl,#brdstats .conr{font-size:10px !important;color:var(--dim) !important}
+
+.top-box,.end-box{display:none !important}
+::selection{background:#3a4a12;color:#fff}
+*{scrollbar-width:thin;scrollbar-color:#3a3a3a #1e1e1e}
+
+/* --- reference polish ------------------------------------------------ */
+#brdheader .box{background:#232323 !important}
+#brdtitle h1{font-size:21px !important}
+#brdtitle h1 span{color:#b4e61e !important}
+#brdmenu{background:#2a2a2a !important}
+#brdmenu a{color:#9a9a9a !important}
+#brdmenu a:hover{color:#fff !important}
+.pun h2{background:#2a2a2a !important;color:#d0d0d0 !important}
+.pun .blocktable td.tcl a{color:#e6e6e6 !important}
+.pun .blocktable td.tcl a:hover{color:#b4e61e !important}
+.pun .blocktable .tcr a{color:#b4e61e !important}
+.pun .blocktable .tcr a:hover{color:#d6ff4a !important}
+.pun .blocktable tr:nth-child(even) td{background:#212121 !important}
+.pun .blocktable tr:hover td{background:#2a2a2a !important}
+.notice-bar{background:#6a1b9a !important;border:1px solid #4a1268 !important;color:#eee !important}
+#brdfooter .box{background:#232323 !important}
+.pun .main .box,.pun .blocktable .box{background:#242424 !important}
+/* --- sensecore 2020 reference pass ---------------------------------- */
+html,body{background:#0f0f0f !important}
+.gs-topbar{position:relative;z-index:5}
+#brdheader{margin:10px 0 0 !important}
+#brdheader .box{background:#232323 !important;border:1px solid #3a3a3a !important;border-radius:0 !important}
+#brdtitle{padding:15px 18px 7px !important}
+#brdtitle h1{font-size:22px !important;font-weight:400 !important;letter-spacing:-0.2px;line-height:1.15;text-transform:lowercase}
+#brdtitle h1 a{color:#e8e8e8 !important}
+#brdtitle h1 a span{color:#b4e61e !important}
+#brddesc{padding:0 18px 4px !important}
+#brddesc p,#brddesc p span{font-size:10px !important;color:#7d7d7d !important;letter-spacing:.2px}
+#brdheader #brdmenu{background:#2a2a2a !important;border-top:1px solid #3a3a3a !important;height:30px;display:flex;align-items:center;margin-top:8px;padding:0 10px !important}
+#brdmenu .gs-mainnav{display:flex;align-items:center;height:30px;flex:0 1 auto;gap:2px}
+#brdmenu .gs-mainnav li{margin:0 !important;padding:0 !important;display:flex;align-items:center}
+#brdmenu .gs-quicknav{margin-left:auto;display:flex;align-items:center;height:30px;font-size:10px;color:#6f6f6f}
+#brdmenu .gs-quicknav li{margin:0 !important;display:flex;align-items:center}
+#brdmenu .gs-quicknav a{color:#8a8a8a !important;padding:0 2px !important}
+#brdmenu .gs-quicknav a:hover{color:#fff !important}
+#brdmenu a{font-size:11px !important;line-height:30px !important;padding:0 8px !important;color:#9a9a9a !important}
+#brdmenu a:hover{color:#fff !important}
+#brdmenu li.isactive a{color:#fff !important}
+#brdwelcome{background:#202020 !important;border-top:1px solid #333 !important;padding:5px 18px 6px !important}
+#brdwelcome p,#brdwelcome li,#brdwelcome .conl,#brdwelcome span{color:#8f8f8f !important;font-size:10px !important}
+#brdwelcome a{color:#b4e61e !important}
+
+.pun h2{background:#2a2a2a !important;border:1px solid #3a3a3a !important;border-bottom:0 !important;color:#d6d6d6 !important;font-size:11px !important;font-weight:700 !important;padding:5px 9px !important}
+.pun .block .box,.pun .blocktable .box,.pun .main .box{background:#232323 !important;border:1px solid #3a3a3a !important}
+.pun .blocktable th{background:#252525 !important;color:#7f7f7f !important;font-size:9px !important;text-transform:uppercase;letter-spacing:.6px;border-bottom:1px solid #3a3a3a !important;padding:5px 10px !important}
+.pun .blocktable td{padding:6px 10px !important;border-bottom:1px solid #2f2f2f !important;font-size:11px !important}
+.pun .blocktable td.tcl h3{font-size:11px !important;font-weight:700;line-height:1.35}
+.pun .blocktable td.tcl h3 a{color:#ededed !important}
+.pun .blocktable td.tcl h3 a:hover{color:#b4e61e !important}
+.pun .blocktable .forumdesc{color:#727272 !important;font-size:10px !important;line-height:1.4;margin-top:1px}
+.pun .blocktable .tcr{width:245px}
+.pun .blocktable .tcr a{color:#b4e61e !important;font-size:10px}
+.pun .blocktable .tcr a:hover{color:#d8ff54 !important}
+.pun .blocktable .tcr .byuser,.pun .blocktable .tcr .dateline{color:#6d6d6d !important;font-size:10px}
+.pun .blocktable tr:hover td{background:#2a2a2a !important}
+
+.notice-bar{background:#6a1b9a !important;border:1px solid #531478 !important;color:#f1e6ff !important;padding:6px 10px;margin:0 0 8px;font-size:11px}
+.notice-bar a{color:#fff !important;text-decoration:underline}
+#announce{margin:10px 0 0 !important}
+#announce .box{border-color:#4d2424 !important}
+.gs-important{display:inline-block;background:#c62828;color:#fff;font-style:normal;font-size:9px;font-weight:700;letter-spacing:.8px;line-height:1.6;padding:0 6px;margin-right:9px;vertical-align:1px}
+#announce-block .usercontent{color:#c4c4c4;font-size:11px;line-height:1.55;padding:8px 10px}
+#announce-block a{color:#b4e61e !important}
+
+#idx1.blocktable .inbox{padding:0 !important}
+#idx1 .inbox>thead,#idx1 .inbox>tbody{display:none}
+#ajaxChatChatList{height:172px;overflow-y:auto;background:#1a1a1a !important;border:0 !important;border-bottom:1px solid #3a3a3a !important;padding:7px 10px}
+#ajaxChatChatList .chat-row{padding:2px 0;line-height:1.45;font-size:11px;border-bottom:1px solid #242424}
+#ajaxChatChatList .chat-row:last-child{border-bottom:0}
+#ajaxChatChatList .chat-time{color:#606060;font-size:9px;margin-right:8px}
+#ajaxChatChatList .chat-name{font-weight:700;margin-right:6px}
+#ajaxChatChatList .chat-text{color:#c6c6c6}
+#ajaxChatChatList .chat-empty{color:#666;font-size:10px;padding:4px 0}
+#ajaxChatInputFieldContainer{display:flex;align-items:center;gap:8px;background:#202020 !important;border:0 !important;padding:6px 10px !important}
+#ajaxChatInputFieldContainer label{color:#8c8c8c;font-size:10px;text-transform:uppercase;letter-spacing:.6px;white-space:nowrap}
+#ajaxChatInputField{flex:1 1 auto;background:#151515 !important;border:1px solid #3a3a3a !important;border-radius:0 !important;color:#dcdcdc !important;height:24px;padding:3px 7px !important;font-size:11px !important}
+#ajaxChatSend{background:#2a2a2a !important;border:1px solid #3a3a3a !important;color:#dcdcdc !important;font-size:11px !important;padding:4px 14px !important;cursor:pointer}
+#ajaxChatSend:hover{background:#333 !important;color:#fff !important;border-color:#4a4a4a !important}
+
+.cloud-banner{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#1d1d1d;border:1px solid #3a3a3a;padding:8px 12px;margin:0 0 8px;font-size:11px}
+.cloud-banner .cloud-code{color:#8a8a8a}
+.cloud-banner .cloud-code strong{font-family:Consolas,"Courier New",monospace;color:#b4e61e;letter-spacing:1px;font-size:12px}
+.cloud-banner a{color:#b4e61e !important;font-weight:700;text-decoration:none}
+.cloud-banner a:hover{color:#d8ff54 !important}
+
+#brdfooter{margin-top:8px !important}
+#brdfooter .box{background:#232323 !important;border:1px solid #3a3a3a !important;border-radius:0 !important}
+#brdfooter .inbox{padding:8px 10px !important}
+#brdfooter p,#brdfooter a,#brdfooter li,#brdfooter span,#brdfooter .conl,#brdfooter .conr{font-size:10px !important;color:#7a7a7a !important}
+#brdfooter strong{color:#b4e61e !important;font-weight:700}
+#brdfooter a:hover{color:#b4e61e !important}
+#brdfooter .conr{float:right;text-align:right}
+#brdstats .inbox{padding:10px 14px !important}
+#brdstats dl{margin:0;padding:0;line-height:1.6}
+#brdstats .conl,#brdstats .conr,#brdstats dd,#brdstats span{font-size:10px !important;color:#8a8a8a !important}
+::selection{background:#3a4a12;color:#fff}
+/* notification strips (mark read / forum actions) */
+.pun .linksb{margin:0 0 8px !important;padding:0 !important}
+.pun .linksb .inbox{background:#6a1b9a !important;border:1px solid #531478 !important;padding:5px 10px !important}
+.pun .linksb a,.pun .linksb p,.pun .linksb span{color:#f3e9ff !important;font-size:10px !important}
+.pun .linksb a:hover{color:#fff !important;text-decoration:underline}
+/* cloud publishing */
+.cloud-hint{display:block;color:#757575;font-size:10px;padding-top:2px}
+#postform input[readonly]{background:#1b1b1b !important;color:#b4e61e !important;font-family:Consolas,"Courier New",monospace;letter-spacing:1px;border-color:#3a3a3a !important}
+.pun code{font-family:Consolas,"Courier New",monospace;color:#b4e61e}
+/* specificity fix: Cobalt resets every .pun div */
+.pun .cloud-banner{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#1d1d1d !important;border:1px solid #3a3a3a !important;padding:8px 12px !important;margin:0 0 8px !important;font-size:11px}
+.pun .chat-row{padding:2px 0 !important;border-bottom:1px solid #242424 !important}
+.pun .chat-row:last-child{border-bottom:0 !important}
+/* Cobalt hides notification bars; the SenseCore reference keeps them visible. */
+.pun .notice-bar{display:block !important;height:auto !important;text-align:left;text-transform:none;text-shadow:none;font-weight:400;font-size:11px;background:#6a1b9a !important;border:1px solid #531478 !important;color:#f3e9ff !important;padding:6px 10px !important;margin:0 0 8px !important}
+.pun .notice-bar a{color:#fff !important;text-decoration:underline}
+.pun .notice-bar{display:block !important;width:auto !important;box-sizing:border-box;background:#6a1b9a !important;background-image:none !important;height:auto !important;text-align:center;text-transform:none;text-shadow:none;font-weight:600;font-size:13px;line-height:18px;border:1px solid #531478 !important;color:#f3e9ff !important;padding:4px 10px !important;margin:0 0 8px !important}
+/* Keep the purple strip for index notifications only; forum navigation stays neutral. */
+.pun .linksb .inbox{background:transparent !important;border:0 !important}
+.pun .linksb a{color:#b4e61e !important}
+.pun .linksb p,.pun .linksb span{color:#8f8f8f !important}
+#punindex .linksb .inbox{background:#6a1b9a !important;border:1px solid #531478 !important;padding:5px 10px !important}
+#punindex .linksb a,#punindex .linksb p,#punindex .linksb span{color:#f3e9ff !important}
+#punindex .linksb a:hover{color:#fff !important;text-decoration:underline}
+
+/* avatars: stored up to 512x512, always rendered at a fixed size so the
+   post layout never breaks and the profile preview matches topics. */
+.pun .postleft .postavatar img,
+.pun .useravatar img{display:block;max-width:128px;height:auto}
+#profileavatar .useravatar{margin:0 0 8px}
+#profileavatar input[type=file]{background:#151515 !important;border:1px solid #3a3a3a !important;color:#c8c8c8 !important;padding:4px 6px !important;font-size:11px !important;max-width:100%}
+#profileavatar .actions{margin-top:8px}
+
+/* admin / marketplace helpers: keep custom pages on the same visual language */
+.sc-inbox-pad{padding:16px}
+.sc-notice-ok{color:#b4e61e;font-weight:600;padding:6px 8px}
+.sc-notice-error{color:#d74b4b;font-weight:600;padding:6px 8px}
+.sc-table-full{width:100%}
+.sc-mono{font-size:11px;font-family:Consolas,"Courier New",monospace;color:#8a8a8a}
+.sc-form-inline{display:inline}
+.sc-form-actions{margin:10px 0 18px}
+.sc-status-active{color:#b4e61e}
+.sc-status-off{color:#d74b4b}
+
+/* nav accents: premium = gold, admin/moderation = red */
+.pun #brdmenu a.usergroup-5{color:#f0b429 !important}
+.pun #brdmenu a.usergroup-5:hover{color:#ffd166 !important}
+.pun #brdmenu a.usergroup-2{color:#e5484d !important}
+.pun #brdmenu a.usergroup-2:hover{color:#ff7378 !important}
+
+/* dynamic notices shown inside the purple strip on the index page */
+#punindex .linksb .sc-notice{text-align:center !important;font-size:13px !important;font-weight:600;
+	color:#f3e9ff !important;margin:0;padding:1px 0;line-height:18px;letter-spacing:.2px}
+
+/* message pages (guest notice, errors): keep the text off the box edge */
+.pun #msg .box .inbox{padding:12px 14px !important}
+.pun #msg .box .inbox p{margin:0 0 10px}
+.pun #msg .box .inbox p:last-child{margin-bottom:0}
+.pun #brdmenu li#navbell a{display:inline-flex;align-items:center;gap:6px}
+
+/* topic view: more air above the breadcrumb, no duplicate bottom bar */
+.pun #brdmain .linkst{margin-top:-4px !important}
+.pun #brdmain .linkst .inbox{padding:4px 12px !important}
+.pun #brdmain .postlinksb{margin-top:10px}
+
+/* snow toggle & canvas */
+.pun #brdmenu li#navsnow a{
+	display:inline-flex;align-items:center;gap:4px;
+	background:transparent !important;border:0 !important;outline:none !important;box-shadow:none !important;
+	cursor:pointer;font-family:inherit;font-size:11px !important;line-height:30px !important;
+	padding:0 9px !important;color:#8a8a8a !important;
+}
+.pun #brdmenu li#navsnow a:hover{color:#fff !important}
+.pun #brdmenu li#navsnow a.is-on{color:#9ad8ff !important}
+.pun #brdmenu li#navsnow a:focus{outline:none !important;box-shadow:none !important}
+#sc-snow-canvas{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:9999}
+
+@media (max-width:960px){
+	#brdheader #brdmenu{height:auto;flex-wrap:wrap;padding:4px 8px !important}
+	#brdmenu .gs-mainnav{flex-wrap:wrap;height:auto}
+	#brdmenu .gs-quicknav{margin-left:0;height:auto;padding-bottom:4px}
+}

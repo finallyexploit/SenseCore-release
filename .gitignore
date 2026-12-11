@@ -1,0 +1,7 @@
+build/
+build-prod/
+*.obj
+*.dll
+*.exe
+*.pdb
+*.user
